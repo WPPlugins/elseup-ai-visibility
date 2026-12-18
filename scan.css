@@ -1,0 +1,18 @@
+#elseup-scan{max-width:960px;color:#111}
+#elseup-scan h1{font-weight:650;letter-spacing:-1px;font-size:32px;margin:28px 0 20px;line-height:1.2}
+#elseup-panel{padding:clamp(16px,3vw,34px);background:#fff;border:1px solid #d9ddd6;border-radius:16px}
+#elseup-panel p{font-size:15px;line-height:1.6;margin:0 0 18px}
+#elseup-panel label{font-weight:600;display:block}
+#elseup-targets{display:block;width:100%;max-width:100%;margin:9px 0 18px;border-radius:8px;padding:6px}
+#elseup-targets option{padding:5px}
+#elseup-run{background:#c7f94e;color:#111;padding:13px 24px;border:none;border-radius:30px;font-size:16px;font-weight:650;cursor:pointer}
+#elseup-run:focus-visible{outline:3px solid #135e96;outline-offset:3px}
+#elseup-run:disabled{background:#ebede9;cursor:wait}
+#elseup-panel #elseup-state{margin:16px 0 0;font-weight:600}
+#elseup-results article{margin-top:24px;overflow-wrap:anywhere}
+#elseup-results h2{background:#111;color:#f6f6f2;padding:16px;border-radius:10px;font-size:16px;line-height:1.45}
+#elseup-results details{border-bottom:1px solid #ddd;padding:14px 4px}
+#elseup-results summary{cursor:pointer;font-size:15px;font-weight:600;line-height:1.5}
+#elseup-results details p{margin:8px 0 0}
+#elseup-results .ev-review{color:#8a3e0a}
+#elseup-results .ev-pass{color:#146330}
